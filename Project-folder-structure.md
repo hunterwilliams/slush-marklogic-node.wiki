@@ -4,6 +4,7 @@
   - gulpfile.js - [Gulp](http://gulpjs.com/) task definitions
   - karma.conf.js - [Karma](http://karma-runner.github.io/0.13/index.html) test
     runner configuration
+  - mlpm.json - [MLPM](http://registry.demo.marklogic.com/docs) dependencies
   - package.json - Node.js dependencies [managed with
     npm](https://docs.npmjs.com/files/package.json)
   - bower_components/
@@ -21,6 +22,8 @@
     - local.properties - Environment-specific Roxy settings (for your local
       machine; not checked into version control)
     - (other files used by Roxy...)
+  - mlpm_modules/ - Installed MarkLogic dependencies managed by MLPM (created
+    after running `mlpm install` in case of dependencies)
   - node-server/ - Files for the thin [Node.js](https://nodejs.org/)
     middle-layer, which performs proxying (largely to bypass
     [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)). It is
@@ -74,7 +77,7 @@
         and [glyphicons](http://glyphicons.com/), used by
         [Bootstrap](http://getbootstrap.com/)
     - images/
-      - logos
+      - logos and other UI images
     - styles/
-      - main.less - [Less](http://lesscss.org/) code, which will be compiled to
-        css by gulp
+      - *.less - [Less](http://lesscss.org/) code, which will be compiled to
+        css by gulp. Includes MarkLogic UI style templates.
