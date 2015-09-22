@@ -8,7 +8,10 @@ As with all projects there are some possible issues that you may encounter while
 * [#207] NPM/Bower Component Issues After Initial Install
 ** *Cause*: Internet connectivity issues during npm install and bower install during initial slush generation
 ** *Detection*: 
-** *Effect*: Some npm and bower components may be missing and throw errors during running
-** *Solution*:
-
+* ``npm ERR!`` during initial slush generation
+* Various JavaScript module missing errors on node or browser console during app running after initial slush generation
+** *Effect*: The app or parts of it may not successfully run correctly after initial slush generation
+** *Solution*: 
+ * Delete the bower_components and/or node_modules folder(s) within your project (It will not hurt anything to delete both, everything will come back assuming you have an internet connection)
+ * Rerun ``npm install`` followed by ``bower install``. Watch for errors in either, warnings are generally fine. 
 
