@@ -1,11 +1,21 @@
-This document aims to capture a concise and confirmed version of the known GitHub issues. 
+This document aims to capture a concise and confirmed version of the known GitHub issues as well as other issues that can occur. 
 
 As with all projects there are some possible issues that you may encounter while using it. Some may depend directly on this project, while others may exist due to components it relies on. Please check this document and the GitHub issues if you believe there is an issue within the project or being affected by a dependency. If you can add to the existing issue or one does not exist, please do not hesitate to create one.
 
+# Known Issues/User Constraints
+
+* Must use unique MarkLogic ports per app
+ * *Cause*: Port Reuse - please check README.md on how to change the ports locally
+ * *Detection*:
+    * ``ml local bootstrap`` failure
+    * ``Error: listen EADDRINUSE``
+    * The exact same content found in different applications
+ * *Effect*: Unable to run the application or data may not be what's expected
+ * *Solution*: Check the README.md on how to alter your ports locally
 
 # Known Issues (v0.2.0) ([List](https://github.com/marklogic/slush-marklogic-node/issues?q=is%3Aopen+is%3Aissue+label%3Abug+milestone%3A0.2.0))
 
-* [#207] NPM/Bower Component Issues After Initial Install
+* [#207] NPM/Bower Component Issues After Initial Slush Generation
   * *Cause*: Internet connectivity issues during npm install and bower install during initial slush generation
   * *Detection*: 
     * ``npm ERR!`` during initial slush generation
@@ -15,3 +25,8 @@ As with all projects there are some possible issues that you may encounter while
      * Delete the bower_components and/or node_modules folder(s) within your project (It will not hurt anything to delete both, everything will come back assuming you have an internet connection)
      * Rerun ``npm install`` followed by ``bower install``. Watch for errors in either, warnings are generally fine. 
 
+* [#211] Port In Use Error When Running Multiple Instances of Slush Generated Sites
+  * *Cause*: Browser Sync have bug dealing with UI port selection ([link](https://github.com/BrowserSync/browser-sync/issues/727))
+  * *Detection*:
+   * ``Error: listen EADDRINUSE`` - when attempting to run gulp serve-local multiple times
+   * 
