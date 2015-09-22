@@ -22,11 +22,14 @@ As with all projects there are some possible issues that you may encounter while
     * Various JavaScript module missing errors on node or browser console during app running after initial slush generation
   * *Effect*: The app or parts of it may not successfully run correctly after initial slush generation
   * *Solution*: 
-     * Delete the bower_components and/or node_modules folder(s) within your project (It will not hurt anything to delete both, everything will come back assuming you have an internet connection)
-     * Rerun ``npm install`` followed by ``bower install``. Watch for errors in either, warnings are generally fine. 
+     1. Delete the bower_components and/or node_modules folder(s) within your project (It will not hurt anything to delete both, everything will come back assuming you have an internet connection)
+     2. Rerun ``npm install`` followed by ``bower install``. Watch for errors in either, warnings are generally fine. 
 
 * [#211] Port In Use Error When Running Multiple Instances of Slush Generated Sites
   * *Cause*: Browser Sync have bug dealing with UI port selection ([link](https://github.com/BrowserSync/browser-sync/issues/727))
-  * *Detection*:
-   * ``Error: listen EADDRINUSE`` - when attempting to run gulp serve-local multiple times
-   * 
+  * *Detection*: ``Error: listen EADDRINUSE`` - when attempting to run gulp serve-local multiple times
+  * *Effect*:  Unable to run another instance of a different generated application
+  * *Solutions*
+     * Change the BrowserSync UI page port ``ui:{ port: 3045 }`` to ~line 593 of your generated gulpfile.js. Feel free to use any open port - *3045* is just an example that may work.
+     * Turn off BrowserSync UI page by adding ``ui:false``, to ~line 593 of one of your generated gulpfile.js 
+     * Remove BrowserSync *not suggested*
