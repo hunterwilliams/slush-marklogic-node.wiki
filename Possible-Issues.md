@@ -13,6 +13,17 @@ As with all projects there are some possible issues that you may encounter while
  * *Effect*: Unable to run the application or data may not be what's expected
  * *Solution*: Check the README.md on how to alter your ports locally
 
+* Loading docs via MarkLogic Content Pump (MLCP) requires Roxy configuration & MLCP install
+  * *Cause*: mlcp-home doesn't exist in ``deploy/local.properties``. MLCP may not exist
+  * *Detection*: 
+    * ``ERROR: MLCP not found or mis-configured...``
+    * Unable to use MLCP
+    * Unable to use MLCP from Roxy
+  * *Effect*: May be difficult to insert sample set or large amounts of data into MarkLogic
+  * *Solution*: 
+    1. Ensure MLCP has been installed. Check README.mdown for more about MLCP
+    2. Add ``mlcp-home`` to ``deploy/local.properties``. Check the README.mdown for more about Roxy
+
 # Known Issues (v0.2.0) ([List](https://github.com/marklogic/slush-marklogic-node/issues?q=is%3Aopen+is%3Aissue+label%3Abug+milestone%3A0.2.0))
 
 * [#207] NPM/Bower Component Issues After Initial Slush Generation
