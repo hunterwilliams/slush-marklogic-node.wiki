@@ -24,6 +24,20 @@ As with all projects there are some possible issues that you may encounter while
     1. Ensure MLCP has been installed. Check README.mdown for more about MLCP
     2. Add ``mlcp-home`` to ``deploy/local.properties``. Check the README.mdown for more about Roxy
 
+* BrowserSync Install Issues on Windows
+  * *Cause*: BrowserSync has dependencies in Windows
+  * *Detection*:
+    * ``npm install`` errors during initial slush generation
+    * ``npm install browser-sync`` throws errors
+    * ``gulp serve-local`` has errors regarding BrowserSync
+    * Editing app resources does not modify them after ``gulp serve-local`` has started
+  * *Effects*:
+    * npm install issues
+    * unable to properly use the app locally
+  * *Solutions*:
+    * http://www.browsersync.io/docs/#windows-users *suggested*
+    * Possibly install this https://support.microsoft.com/en-us/kb/2977003 or installing Python 2.7+, then run ``npm install browser-sync``
+
 # Known Issues (v0.2.0) ([List](https://github.com/marklogic/slush-marklogic-node/issues?q=is%3Aopen+is%3Aissue+label%3Abug+milestone%3A0.2.0))
 
 * [#207] NPM/Bower Component Issues After Initial Slush Generation
