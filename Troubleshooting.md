@@ -1,17 +1,17 @@
-This document aims to capture a concise and confirmed version of the known GitHub issues as well as other issues that can occur.
+This document aims to capture a concise and confirmed version of the known [GitHub issues](https://github.com/marklogic/slush-marklogic-node/issues) as well as other issues that can occur.
 
-As with all projects there are some possible issues that you may encounter while using it. Some may depend directly on this project, while others may exist due to components it relies on. Please check this document and the GitHub issues if you believe there is an issue within the project or being affected by a dependency. If you can add to the existing issue or one does not exist, please do not hesitate to create one.
+As with all projects there are some possible issues that you may encounter while using it. Some may depend directly on this [project](https://github.com/marklogic/slush-marklogic-node), while others may exist due to components it relies on. Please check this document and the GitHub issues if you believe there is an issue within the project or being affected by a dependency. If you can add to the existing issue or one does not exist, please do not hesitate to create one.
 
 # Known Issues/User Constraints
 
 * Must use unique MarkLogic ports per app
- * *Cause*: Port Reuse - please check ``README.mdown`` on how to change the ports locally
+ * *Cause*: Port Reuse - please check [[``README.mdown``](https://github.com/marklogic/slush-marklogic-node/blob/master/README.mdown)](https://github.com/marklogic/slush-marklogic-node/blob/master/README.mdown) on how to change the ports locally
  * *Detection*:
     * ``ml local bootstrap`` failure
     * ``Error: listen EADDRINUSE``
     * The exact same content found in different applications
  * *Effect*: Unable to run the application or data may not be what's expected
- * *Solution*: Check the ``README.mdown`` on how to alter your ports locally
+ * *Solution*: Check the [``README.mdown``](https://github.com/marklogic/slush-marklogic-node/blob/master/README.mdown) on how to alter your ports locally
 
 * Loading docs via MarkLogic Content Pump (MLCP) requires Roxy configuration & MLCP install
   * *Cause*: mlcp-home doesn't exist in ``deploy/local.properties``. MLCP may not exist
@@ -21,8 +21,8 @@ As with all projects there are some possible issues that you may encounter while
     * Unable to use MLCP from Roxy
   * *Effect*: May be difficult to insert sample set or large amounts of data into MarkLogic
   * *Solution*:
-    1. Ensure MLCP has been installed. Check ``README.mdown`` for more about MLCP
-    2. Add ``mlcp-home`` to ``deploy/local.properties``. Check ``README.mdown`` for more about Roxy
+    1. Ensure MLCP has been installed. Check [``README.mdown``](https://github.com/marklogic/slush-marklogic-node/blob/master/README.mdown) for more about MLCP
+    2. Add ``mlcp-home`` to ``deploy/local.properties``. Check [``README.mdown``](https://github.com/marklogic/slush-marklogic-node/blob/master/README.mdown) for more about Roxy
 
 * BrowserSync Install Issues on Windows
   * *Cause*: BrowserSync has dependencies in Windows
