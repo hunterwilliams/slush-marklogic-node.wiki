@@ -1,6 +1,6 @@
 This document aims to capture a concise and confirmed version of the known [GitHub issues](https://github.com/marklogic/slush-marklogic-node/issues) as well as other issues that can occur.
 
-As with all projects there are some possible issues that you may encounter while using it. Some may depend directly on this [project](https://github.com/marklogic/slush-marklogic-node), while others may exist due to components it relies on. Please check this document and the GitHub issues if you believe there is an issue within the project or being affected by a dependency. If you can add to the existing issue or one does not exist, please do not hesitate to create one.
+As with all projects there are some possible issues that you may encounter while using it. Some may depend directly on this [project](https://github.com/marklogic/slush-marklogic-node), while others may exist due to components it relies on. Please check this document and the [GitHub issues](https://github.com/marklogic/slush-marklogic-node/issues) if you believe there is an issue within the project or being affected by a dependency. If you can add to the existing issue or one does not exist, please do not hesitate to create one.
 
 # Known Issues/User Constraints
 
